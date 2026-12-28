@@ -429,6 +429,6 @@ No license is currently specified. All rights remain with the repository owner u
 
 <div align="center">
 
-**RabbitHole: don't just save information. Connect it**
+**RabbitHole: don't just save information. Connect it.**
 
 </div>
